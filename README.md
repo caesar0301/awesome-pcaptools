@@ -121,6 +121,8 @@ Traffic Analysis/Inspection<a name="analysis"></a>
 
 * [Ettercap](https://github.com/Ettercap/ettercap): is a suite of tools for traffic capture and analysis using ARP Poisoning (A form of MitM attack, only use on networks you control)
 
+* [FrameAssembly](https://github.com/SteveWinschel/FrameAssembly): FrameAssembly is a domain-specific language (.frasm) and bidirectional compiler/decompiler for crafting, inspecting, and editing PCAP and PCAPNG packet captures across 140+ L2–L7 protocols—spanning enterprise IT, routing (BGP, OSPF, MPLS, SRv6), 5G/telecom (GTP, NGAP, PFCP), and ICS/OT (Modbus, DNP3, PROFINET, S7comm, IEC 61850). Available as a cross-platform CLI, VS Code extension, and live WebAssembly playground at [frameassembly-lang.dev](https://frameassembly-lang.dev/).
+  
 * [HttpSniffer](https://github.com/caesar0301/http-sniffer): A multi-threading tool to sniff TCP flow statistics and embedded HTTP headers from PCAP file. Each TCP flow carrying HTTP is exported to text file in JSON format.
 
 * [Ipsumdump](https://github.com/kohler/ipsumdump): summarizes TCP/IP dump files into a self-describing ASCII format easily readable by humans and programs. Ipsumdump can read packets from network interfaces, from tcpdump files, and from existing ipsumdump files. It will transparently uncompress tcpdump or ipsumdump files when necessary. It can randomly sample traffic, filter traffic based on its contents, anonymize IP addresses, and sort packets from multiple dumps by timestamp. Also, it can optionally create a tcpdump file containing actual packet data. It's also convenient to work with CLICK as a inserted module.
