@@ -121,6 +121,8 @@ Traffic Analysis/Inspection<a name="analysis"></a>
 
 * [Ettercap](https://github.com/Ettercap/ettercap): is a suite of tools for traffic capture and analysis using ARP Poisoning (A form of MitM attack, only use on networks you control)
 
+* [hicelltek-5g-lte-wireshark-traces](https://github.com/tsebai/hicelltek-5g-lte-wireshark-traces): Python CLI inspector and 3GPP Release 18 5G NR SA / 4G LTE RRC and NAS PCAPNG sample captures using Wireshark EXPORTED_PDU (DLT 252) framing.
+
 * [HttpSniffer](https://github.com/caesar0301/http-sniffer): A multi-threading tool to sniff TCP flow statistics and embedded HTTP headers from PCAP file. Each TCP flow carrying HTTP is exported to text file in JSON format.
 
 * [Ipsumdump](https://github.com/kohler/ipsumdump): summarizes TCP/IP dump files into a self-describing ASCII format easily readable by humans and programs. Ipsumdump can read packets from network interfaces, from tcpdump files, and from existing ipsumdump files. It will transparently uncompress tcpdump or ipsumdump files when necessary. It can randomly sample traffic, filter traffic based on its contents, anonymize IP addresses, and sort packets from multiple dumps by timestamp. Also, it can optionally create a tcpdump file containing actual packet data. It's also convenient to work with CLICK as a inserted module.
