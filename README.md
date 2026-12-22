@@ -209,6 +209,8 @@ Traffic Analysis/Inspection<a name="analysis"></a>
 
 * [WAND](https://research.wand.net.nz/): A wonderful collection of tools built on libtrace to process network traffic, which is from The University of Waikato. I love this project!
 
+* [WebFileTools PCAP Analyzer](https://webfiletools.com/en/pcap-analyzer): Web tool that summarizes .pcap/.pcapng files (protocols, top talkers, DNS/HTTP, anomalies). A local mode parses the capture in the browser; an optional server mode uses tshark.
+
 * [WinDivert](https://github.com/basil00/WinDivert): is a Windows library for user-mode packet interception.
 
 * [WinDump](https://www.winpcap.org/windump/): is the Windows equivalent of tcpdump, uses WinPcap.
