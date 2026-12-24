@@ -275,6 +275,7 @@ USB
 
 ### Analysis
 * [USBPcapOdinDumper](https://github.com/KOLANICH/USBPcapOdinDumper) - transforms .pcap files with `usbmon` and `USBPcap` frames format of captures from flashing an Android phone with Odin or [Heimdall](https://gitlab.com/BenjaminDobell/Heimdall) into a set of files with frames payload. Useful for reverse-engineering. Has a modular architecture easily transformable for other applications formats.
+* [pcapcreds](https://github.com/tanm-sys/pcapcreds) - extracts credentials from packet captures: HTTP basic and form auth, FTP, SMTP AUTH, and telnet, with TCP stream reassembly.
 
 
 Related Projects<a name="others"></a>
