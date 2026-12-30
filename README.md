@@ -259,6 +259,8 @@ File Extraction<a name="fileextraction"></a>
 
 * [scalpel](https://github.com/sleuthkit/scalpel): Scalpel is an open source data carving tool.
 
+* [SnapApp PCAP Opener](https://snapapp.im/open-pcap-file): Zero-upload browser PCAP and PCAPNG packet inspector that parses captures 100% locally in browser memory (no server upload, no install), with protocol filtering, payload inspection, and CSV/JSON export.
+
 * [Snort](https://www.snort.org/): is an open source network intrusion prevention and detection system (IDS/IPS) developed by Sourcefire, now owned by Cisco. Combining the benefits of signature, protocol and anomaly- based inspection, Snort is the most widely deployed IDS/IPS technology worldwide.
 
 * [Tcpick](http://tcpick.sourceforge.net/): is a textmode sniffer libpcap-based that can track, reassemble and reorder tcp streams. Tcpick is able to save the captured flows in different files or displays them in the terminal, and so it is useful to sniff files that are transmitted via ftp or http. It can display all the stream on the terminal, when the connection is closed in different display modes like hexdump, hexdump + ascii, only printable characters, raw mode and so on.
